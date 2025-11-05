@@ -1,0 +1,21 @@
+button {
+  background: rgba(113, 63, 255);
+  box-shadow: 0px 6px 12px rgba(113, 63, 255, 0.25);
+  border-radius: 14px;
+  padding: 13px 30px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+button:hover {
+  background: rgba(113, 63, 255, 0.5);
+  box-shadow: 0 4px 12px rgba(116, 116, 116, 0.3);
+}
+
+button:focus {
+  outline: 2px solid rgb(88, 48, 199, 0.7);
+}

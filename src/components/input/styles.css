@@ -1,0 +1,29 @@
+input {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  margin: 8px 0 20px 0;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+input:focus {
+  outline: 2px solid rgb(88, 48, 199, 0.7);
+}
+
+input:hover {
+  border-color: #cbd5e1;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 5px;
+  color: #475569;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
